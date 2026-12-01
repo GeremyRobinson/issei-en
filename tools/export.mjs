@@ -27,6 +27,7 @@ Options:
   --extra-host <host>  Also treat this host as an asset CDN (repeatable)
   --keep-analytics     Keep the builder's analytics / editor-bar scripts
   --keep-names         Don't replace the builder's name in the output
+  --keep-badge         Keep the builder's "Made in" badge on the pages
   -h, --help           Show this help
 `;
 
@@ -40,6 +41,7 @@ const { values: opts, positionals } = parseArgs({
     "extra-host": { type: "string", multiple: true, default: [] },
     "base-path": { type: "string", default: "/" },
     "keep-analytics": { type: "boolean", default: false },
+    "keep-badge": { type: "boolean", default: false },
     "keep-names": { type: "boolean", default: false },
     help: { type: "boolean", short: "h", default: false },
   },
@@ -538,6 +540,52 @@ async function unbrand(dir) {
   }
 }
 
+/**
+ * Removes the builder's "Made in" badge from the finished files, whatever name
+ * they carry by now: its container element and CSS rules from every page, and
+ * the runtime's render into that container, so the badge's code never loads.
+ * Returns the files it changed.
+ */
+async function dropBadge(dir) {
+  const { readdir, readFile, stat } = await import("node:fs/promises");
+  const id = "__[A-Za-z]+-badge-container";
+  const walk = async (d) => (await Promise.all((await readdir(d)).map(async (f) => {
+    const p = path.join(d, f);
+    return (await stat(p)).isDirectory() ? walk(p) : [p];
+  }))).flat();
+  const changed = [];
+  for (const f of await walk(dir)) {
+    const isHtml = f.endsWith(".html");
+    if (!isHtml && !/\.m?js$/.test(f)) continue;
+    const before = await readFile(f, "utf8");
+    if (!/-badge-container/.test(before)) continue;
+    let t = before;
+    if (isHtml) {
+      const open = t.search(new RegExp(`<div\\b[^>]*\\bid=["']${id}["'][^>]*>`));
+      if (open >= 0) {
+        const tags = /<\/?div\b[^>]*>/gi;
+        tags.lastIndex = open;
+        let depth = 0, m;
+        while ((m = tags.exec(t))) {
+          depth += m[0][1] === "/" ? -1 : 1;
+          if (!depth) { t = t.slice(0, open) + t.slice(tags.lastIndex); break; }
+        }
+      }
+      t = t
+        .replace(new RegExp(`@supports[^{]*\\{#${id}\\{[^}]*\\}\\}`, "g"), "")
+        .replace(new RegExp(`#${id}\\{[^}]*\\}`, "g"), "");
+    } else {
+      // render(document.getElementById(`__x-badge-container`), ...) -> skipped when the container is gone.
+      t = t.replace(
+        new RegExp(`([A-Za-z_$][\\w$]*)\\(document\\.getElementById\\((["'\`])(${id})\\2\\)`, "g"),
+        (m, render, q, name) => `((e,...a)=>e&&${render}(e,...a))(document.getElementById(${q}${name}${q})`
+      );
+    }
+    if (t !== before) { await writeFile(f, t); changed.push(path.relative(dir, f)); }
+  }
+  return changed;
+}
+
 // ---------------------------------------------------------------- main
 
 let lastProgress = 0;
@@ -560,6 +608,7 @@ await loadSitemap();
 await drain();
 const { files, pages } = await writeOutput();
 if (!opts["keep-names"]) await unbrand(OUT);
+if (!opts["keep-badge"]) log(`Badge removed from ${(await dropBadge(OUT)).length} files`);
 log(`\nDone: ${pages.length} pages, ${files} files written to ${OUT}`);
 if (failures.length) {
   console.error(`${failures.length} downloads failed (listed in export-report.json):`);
