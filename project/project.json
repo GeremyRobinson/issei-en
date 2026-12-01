@@ -2,7 +2,8 @@
   "project": {
     "id": "2029983ee8c3f88588f2a75a9c700707eb01fd37cb362f165023d51fc8c7db2d",
     "name": "ISSEI-EN (NEW)",
-    "apiVersion1Id": "277832143"
+    "apiVersion1Id": "277832143",
+    "automationStartedSignal": true
   },
   "publish": {
     "production": {
@@ -19,5 +20,5 @@
     }
   },
   "nodes": 1106,
-  "savedAt": "2026-11-21T01:43:41.044Z"
+  "savedAt": "2026-12-01T03:14:53.364Z"
 }
