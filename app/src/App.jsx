@@ -6,9 +6,6 @@ const NotFound = lazy(() => import("./pages/NotFound.jsx"));
 const Terms = lazy(() => import("./pages/Terms.jsx"));
 const IndexPricing = lazy(() => import("./pages/IndexPricing.jsx"));
 const Index = lazy(() => import("./pages/Index.jsx"));
-const ShopSei = lazy(() => import("./pages/ShopSei.jsx"));
-const ShopUji = lazy(() => import("./pages/ShopUji.jsx"));
-const ShopKyo = lazy(() => import("./pages/ShopKyo.jsx"));
 const IndexSei = lazy(() => import("./pages/IndexSei.jsx"));
 const IndexUji = lazy(() => import("./pages/IndexUji.jsx"));
 const IndexKyo = lazy(() => import("./pages/IndexKyo.jsx"));
@@ -22,9 +19,6 @@ const ROUTES = {
   "/terms/": { page: Terms, title: "ISSEI—EN", description: "ISSEI—EN is a distributor of high-grade ceremonial matcha sourced exclusively from Japan." },
   "/index/pricing/": { page: IndexPricing, title: "ISSEI—EN", description: "ISSEI—EN is a distributor of high-grade ceremonial matcha sourced exclusively from Japan." },
   "/index/": { page: Index, title: "ISSEI—EN", description: "ISSEI—EN is a distributor of high-grade ceremonial matcha sourced exclusively from Japan." },
-  "/shop/sei/": { page: ShopSei, title: "0100, SEI -  ISSEI—EN", description: "An umami—forward matcha with rich texture and depth, originating from Uji, Kyoto. Sei uses Ujihikari, a rare and highly prized single cultivar, grown reed shaded and hand-picked." },
-  "/shop/uji/": { page: ShopUji, title: "0110, UJI -  ISSEI—EN", description: "UJIHIKARI, SAMIDORI" },
-  "/shop/kyo/": { page: ShopKyo, title: "0120, KYO -  ISSEI—EN", description: "UJIHIKARI, SAMIDORI" },
   "/index/sei/": { page: IndexSei, title: "SEI, ISSEI—EN", description: "ISSEI—EN is a distributor of high-grade ceremonial matcha sourced exclusively from Japan." },
   "/index/uji/": { page: IndexUji, title: "UJI, ISSEI—EN", description: "ISSEI—EN is a distributor of high-grade ceremonial matcha sourced exclusively from Japan." },
   "/index/kyo/": { page: IndexKyo, title: "KYO, ISSEI—EN", description: "ISSEI—EN is a distributor of high-grade ceremonial matcha sourced exclusively from Japan." },

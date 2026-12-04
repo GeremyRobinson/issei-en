@@ -134,6 +134,16 @@
     },
     {
       "type": "number",
+      "id": "sVGmfkc1Q",
+      "name": "50g"
+    },
+    {
+      "type": "number",
+      "id": "oQ5sXSwAW",
+      "name": "100g"
+    },
+    {
+      "type": "number",
       "id": "IkunJY3cP",
       "name": "1kg"
     },
@@ -195,7 +205,7 @@
       "id": "bgZeI2WBT",
       "nodeId": "bgZeI2WBT",
       "createdAt": "2026-04-16T22:53:23.722Z",
-      "updatedAt": "2026-11-20T23:48:26.154Z",
+      "updatedAt": "2026-12-03T08:48:36.307Z",
       "slug": "sei",
       "slugByLocale": {},
       "draft": false,
@@ -311,6 +321,14 @@
           "type": "number",
           "value": 36
         },
+        "sVGmfkc1Q": {
+          "type": "number",
+          "value": 89
+        },
+        "oQ5sXSwAW": {
+          "type": "number",
+          "value": 159
+        },
         "IkunJY3cP": {
           "type": "number",
           "value": 625
@@ -351,7 +369,7 @@
       "id": "chx2TfzT2",
       "nodeId": "chx2TfzT2",
       "createdAt": "2026-04-16T22:53:23.723Z",
-      "updatedAt": "2026-11-21T00:04:59.444Z",
+      "updatedAt": "2026-12-03T08:48:40.459Z",
       "slug": "uji",
       "slugByLocale": {},
       "draft": false,
@@ -466,6 +484,14 @@
           "type": "number",
           "value": 24
         },
+        "sVGmfkc1Q": {
+          "type": "number",
+          "value": 59
+        },
+        "oQ5sXSwAW": {
+          "type": "number",
+          "value": 109
+        },
         "IkunJY3cP": {
           "type": "number",
           "value": 475
@@ -506,7 +532,7 @@
       "id": "bivOS3tst",
       "nodeId": "bivOS3tst",
       "createdAt": "2026-04-16T22:53:23.722Z",
-      "updatedAt": "2026-11-21T00:05:02.977Z",
+      "updatedAt": "2026-12-03T08:48:44.574Z",
       "slug": "kyo",
       "slugByLocale": {},
       "draft": false,
@@ -621,6 +647,14 @@
           "type": "number",
           "value": 19
         },
+        "sVGmfkc1Q": {
+          "type": "number",
+          "value": 49
+        },
+        "oQ5sXSwAW": {
+          "type": "number",
+          "value": 89
+        },
         "IkunJY3cP": {
           "type": "number",
           "value": 375
@@ -661,7 +695,7 @@
       "id": "zpYJS4OXk",
       "nodeId": "zpYJS4OXk",
       "createdAt": "2026-04-16T22:53:23.723Z",
-      "updatedAt": "2026-11-21T00:48:33.406Z",
+      "updatedAt": "2026-12-04T02:59:03.570Z",
       "slug": "en",
       "slugByLocale": {},
       "draft": false,
@@ -753,7 +787,7 @@
         },
         "Z1Tm438ww": {
           "type": "string",
-          "value": "1:2",
+          "value": "1:6",
           "valueByLocale": {}
         },
         "SWof_yYpW": {
@@ -776,6 +810,14 @@
         "nAAux52Ya": {
           "type": "number",
           "value": 14
+        },
+        "sVGmfkc1Q": {
+          "type": "number",
+          "value": 35
+        },
+        "oQ5sXSwAW": {
+          "type": "number",
+          "value": 65
         },
         "IkunJY3cP": {
           "type": "number",
@@ -933,6 +975,14 @@
           "type": "number",
           "value": 13
         },
+        "sVGmfkc1Q": {
+          "type": "number",
+          "value": 0
+        },
+        "oQ5sXSwAW": {
+          "type": "number",
+          "value": 0
+        },
         "IkunJY3cP": {
           "type": "number",
           "value": 275
@@ -1088,6 +1138,14 @@
         "nAAux52Ya": {
           "type": "number",
           "value": 10
+        },
+        "sVGmfkc1Q": {
+          "type": "number",
+          "value": 0
+        },
+        "oQ5sXSwAW": {
+          "type": "number",
+          "value": 0
         },
         "IkunJY3cP": {
           "type": "number",

@@ -6,7 +6,7 @@ export default function Home() {
     <>
       <style>{css}</style>
       <style>{":root body { background: var(--token-b1a6225c-ec6e-40cd-9498-8ca63330d65a, rgb(255, 255, 255)); }"}</style>
-      <div className="s-k2KjY s-kCXb3 s-6Iytk s-XWeca s-bop55n" data-layout-template="true" style={{ "minHeight": "100vh", "width": "auto" }}>
+      <div className="s-jxMnD s-kCXb3 s-6Iytk s-XWeca s-bop55n" data-layout-template="true" style={{ "minHeight": "100vh", "width": "auto" }}>
         <div className="s-12dw9em" data-name="Nav">
           <div className="s-rbdyj1" data-name="Menu">
             <div className="s-184q9m1" data-name="Links">
@@ -45,7 +45,7 @@ export default function Home() {
               </p>
             </div>
           </div>
-          <div className="s-fcy6s5 hidden-e8phm7" data-name="Clock">
+          <div className="s-fcy6s5 hidden-e8phm7" data-name="Right">
             <div className="s-1qsxuyt-container" data-code-component-plugin-id="84d4c1" data-name="Clock" name="Clock">
               <LiveLocalTextClock {...{"blendMode":"difference","borderRadius":0,"boxShadow":"","color":"var(--token-e4f9106e-7989-4872-8b79-4f8ee88339f9, rgb(255, 255, 255))","font":{"fontFamily":"\"Trainer Grotesk Regular WIP 0010\", \"Trainer Grotesk Regular WIP 0010 Placeholder\", sans-serif","fontFeatureSettings":"normal","fontSize":"calc(var(--studio-root-font-size, 1rem) * 0.88)","fontStyle":"normal","fontWeight":400,"letterSpacing":"0em","lineHeight":"1.2em","textAlign":"center"},"horizontalAlign":"flex-start","padding":"0px","showGMT":true,"verticalAlign":"center"}} />
             </div>

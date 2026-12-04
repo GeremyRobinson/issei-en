@@ -1,13 +1,13 @@
 {
   "source": "https://issei-en.com",
-  "exportedAt": "2026-12-01T23:24:03.868Z",
+  "exportedAt": "2026-12-04T09:48:19.446Z",
   "mode": "interactive",
   "publish": {
-    "build": "cd31e1f",
-    "publishedAt": "2026-11-21T00:48:00.000Z",
-    "published": "Nov 21, 2026, 12:48 AM UTC",
-    "cmsFiles": 4,
-    "cmsCollections": 3
+    "build": "d96cbe8",
+    "publishedAt": "2026-12-04T02:59:00.000Z",
+    "published": "Dec 4, 2026, 2:59 AM UTC",
+    "cmsFiles": 3,
+    "cmsCollections": 2
   },
   "pages": [
     "index.html",
@@ -15,9 +15,6 @@
     "terms/index.html",
     "index/pricing/index.html",
     "index/index.html",
-    "shop/sei/index.html",
-    "shop/uji/index.html",
-    "shop/kyo/index.html",
     "index/sei/index.html",
     "index/uji/index.html",
     "index/kyo/index.html",
@@ -25,6 +22,6 @@
     "index/rei/index.html",
     "index/ko/index.html"
   ],
-  "files": 161,
+  "files": 135,
   "failures": []
 }

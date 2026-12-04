@@ -7,18 +7,18 @@
   },
   "publish": {
     "production": {
-      "deploymentTime": 1795222116957,
+      "deploymentTime": 1796353149830,
       "optimizationStatus": "optimized",
       "url": "https://issei-en.com",
       "currentPageUrl": "https://issei-en.com/"
     },
     "staging": {
-      "deploymentTime": 1795222116957,
+      "deploymentTime": 1796353149830,
       "optimizationStatus": "optimized",
       "url": "https://loud-use-412525.studio.app",
       "currentPageUrl": "https://loud-use-412525.studio.app/"
     }
   },
-  "nodes": 1106,
-  "savedAt": "2026-12-01T23:24:26.601Z"
+  "nodes": 1537,
+  "savedAt": "2026-12-04T09:48:59.939Z"
 }

@@ -93,11 +93,9 @@
           "visible": true,
           "locked": false,
           "componentIdentifier": "local-module:canvasComponent/eDVPR73HP:default",
-          "insertURL": "https://studio.com/m/Grid-hsy3Mm.js@lAaBU1vpLh7O3zNttjKP",
+          "insertURL": "https://studio.com/m/Grid-hsy3Mm.js@gH4unxJsyzHCKSM9AeT7",
           "componentName": "Grid",
-          "controls": {
-            "variant": "crq7o8T_J"
-          },
+          "controls": {},
           "rotation": 0,
           "opacity": 1,
           "position": "absolute",
@@ -114,40 +112,7 @@
           "maxHeight": null,
           "minHeight": null,
           "aspectRatio": null,
-          "typedControls": {
-            "variant": {
-              "type": "enum",
-              "key": "variant",
-              "title": "Variant",
-              "options": [
-                {
-                  "id": "crq7o8T_J",
-                  "title": "Desktop"
-                },
-                {
-                  "id": "qPLuSwUBR",
-                  "title": "Phone"
-                }
-              ],
-              "value": "crq7o8T_J"
-            },
-            "ObIkOckGl": {
-              "type": "enum",
-              "key": "ObIkOckGl",
-              "title": "Option",
-              "options": [
-                {
-                  "id": "sbVJ1hdZf",
-                  "title": "Matcha"
-                },
-                {
-                  "id": "aDtHFRigJ",
-                  "title": "Hojicha"
-                }
-              ],
-              "value": null
-            }
-          },
+          "typedControls": {},
           "isReplica": false,
           "children": []
         }
@@ -238,11 +203,9 @@
           "visible": true,
           "locked": false,
           "componentIdentifier": "local-module:canvasComponent/eDVPR73HP:default",
-          "insertURL": "https://studio.com/m/Grid-hsy3Mm.js@lAaBU1vpLh7O3zNttjKP",
+          "insertURL": "https://studio.com/m/Grid-hsy3Mm.js@gH4unxJsyzHCKSM9AeT7",
           "componentName": "Grid",
-          "controls": {
-            "variant": "crq7o8T_J"
-          },
+          "controls": {},
           "rotation": 0,
           "opacity": 1,
           "position": "absolute",
@@ -259,40 +222,7 @@
           "maxHeight": null,
           "minHeight": null,
           "aspectRatio": null,
-          "typedControls": {
-            "variant": {
-              "type": "enum",
-              "key": "variant",
-              "title": "Variant",
-              "options": [
-                {
-                  "id": "crq7o8T_J",
-                  "title": "Desktop"
-                },
-                {
-                  "id": "qPLuSwUBR",
-                  "title": "Phone"
-                }
-              ],
-              "value": "crq7o8T_J"
-            },
-            "ObIkOckGl": {
-              "type": "enum",
-              "key": "ObIkOckGl",
-              "title": "Option",
-              "options": [
-                {
-                  "id": "sbVJ1hdZf",
-                  "title": "Matcha"
-                },
-                {
-                  "id": "aDtHFRigJ",
-                  "title": "Hojicha"
-                }
-              ],
-              "value": null
-            }
-          },
+          "typedControls": {},
           "isReplica": true,
           "children": []
         }
@@ -383,11 +313,9 @@
           "visible": true,
           "locked": false,
           "componentIdentifier": "local-module:canvasComponent/eDVPR73HP:default",
-          "insertURL": "https://studio.com/m/Grid-hsy3Mm.js@lAaBU1vpLh7O3zNttjKP",
+          "insertURL": "https://studio.com/m/Grid-hsy3Mm.js@gH4unxJsyzHCKSM9AeT7",
           "componentName": "Grid",
-          "controls": {
-            "variant": "qPLuSwUBR"
-          },
+          "controls": {},
           "rotation": 0,
           "opacity": 1,
           "position": "absolute",
@@ -404,40 +332,7 @@
           "maxHeight": null,
           "minHeight": null,
           "aspectRatio": null,
-          "typedControls": {
-            "variant": {
-              "type": "enum",
-              "key": "variant",
-              "title": "Variant",
-              "options": [
-                {
-                  "id": "crq7o8T_J",
-                  "title": "Desktop"
-                },
-                {
-                  "id": "qPLuSwUBR",
-                  "title": "Phone"
-                }
-              ],
-              "value": "qPLuSwUBR"
-            },
-            "ObIkOckGl": {
-              "type": "enum",
-              "key": "ObIkOckGl",
-              "title": "Option",
-              "options": [
-                {
-                  "id": "sbVJ1hdZf",
-                  "title": "Matcha"
-                },
-                {
-                  "id": "aDtHFRigJ",
-                  "title": "Hojicha"
-                }
-              ],
-              "value": null
-            }
-          },
+          "typedControls": {},
           "isReplica": true,
           "children": []
         }

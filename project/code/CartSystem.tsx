@@ -5,6 +5,7 @@ import {
     useMemo,
     useRef,
     useState,
+    useSyncExternalStore,
     startTransition,
     type CSSProperties,
     type ComponentType,
@@ -1076,4 +1077,95 @@ export function withIncreaseQty(
     Component: ComponentType<any>
 ): ComponentType<any> {
     return changeQtyOnClick(Component, 1)
+}
+
+/* Quantity picker (the "— 1 +" control in the Add component) */
+
+let pickerQty = 1
+let pickerPath = ""
+const pickerListeners = new Set<() => void>()
+
+function currentPath(): string {
+    return typeof window === "undefined" ? "" : window.location.pathname
+}
+
+function readPickerQty(): number {
+    return pickerPath === currentPath() ? pickerQty : 1
+}
+
+function setPickerQty(next: number): void {
+    pickerPath = currentPath()
+    pickerQty = Math.max(1, Math.min(99, Math.floor(next)))
+    for (const listener of pickerListeners) listener()
+}
+
+function subscribePickerQty(listener: () => void) {
+    pickerListeners.add(listener)
+    return () => {
+        pickerListeners.delete(listener)
+    }
+}
+
+/** The quantity chosen in the picker on the current product page (resets to 1 on each page). */
+export const quantityPicker = { read: readPickerQty, set: setPickerQty }
+
+function usePickerQty(): number {
+    return useSyncExternalStore(subscribePickerQty, readPickerQty, () => 1)
+}
+
+function pickerStep(Component: ComponentType<any>, delta: number): ComponentType<any> {
+    return forwardRef<HTMLElement, any>(function QtyPickerStep(props, ref) {
+        const step = useCallback(() => setPickerQty(readPickerQty() + delta), [])
+
+        const handleClick = useCallback(
+            (event: MouseEvent<HTMLElement>) => {
+                event.preventDefault()
+                props.onClick?.(event)
+                step()
+            },
+            [props, step]
+        )
+
+        const handleKeyDown = useCallback(
+            (event: KeyboardEvent<HTMLElement>) => {
+                props.onKeyDown?.(event)
+                if (event.defaultPrevented) return
+                if (event.key !== "Enter" && event.key !== " ") return
+                event.preventDefault()
+                step()
+            },
+            [props, step]
+        )
+
+        return (
+            <Component
+                ref={ref}
+                {...props}
+                role={props.role ?? "button"}
+                tabIndex={props.tabIndex ?? 0}
+                aria-label={delta < 0 ? "Decrease quantity" : "Increase quantity"}
+                onClick={handleClick}
+                onKeyDown={handleKeyDown}
+                style={{ ...props.style, cursor: "pointer", userSelect: "none" }}
+            />
+        )
+    })
+}
+
+/** Attach to the picker's "—". Lowers the quantity, never below 1. */
+export function withQtyPickerMinus(Component: ComponentType<any>): ComponentType<any> {
+    return pickerStep(Component, -1)
+}
+
+/** Attach to the picker's "+". Raises the quantity, up to 99. */
+export function withQtyPickerPlus(Component: ComponentType<any>): ComponentType<any> {
+    return pickerStep(Component, 1)
+}
+
+/** Attach to the picker's number. Shows the current quantity. */
+export function withQtyPickerValue(Component: ComponentType<any>): ComponentType<any> {
+    return forwardRef<HTMLElement, any>(function QtyPickerValue(props, ref) {
+        const qty = usePickerQty()
+        return <Component ref={ref} {...props} text={String(qty)} aria-live="polite" />
+    })
 }

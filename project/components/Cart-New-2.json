@@ -5,7 +5,7 @@
   "__class": "ComponentNode",
   "name": "Cart (New) 2",
   "componentIdentifier": "local-module:canvasComponent/DtEaXMYuI:default",
-  "insertURL": "https://studio.com/m/Cart-New-2-DvnYsS.js@e77lKaiRmeHgIrNGCTAX",
+  "insertURL": "https://studio.com/m/Cart-New-2-DvnYsS.js@HSVVAIFGQU6NjswOWcbi",
   "componentName": "Cart (New) 2",
   "isReplica": false,
   "children": [
@@ -1117,7 +1117,7 @@
           "id": "uad0tPpQl",
           "originalId": null,
           "__class": "FrameNode",
-          "name": "Products",
+          "name": "Collection List",
           "visible": true,
           "locked": false,
           "backgroundColor": null,
@@ -1186,7 +1186,7 @@
               "id": "Jien3thzo",
               "originalId": null,
               "__class": "FrameNode",
-              "name": "Product",
+              "name": "Collection Item",
               "visible": true,
               "locked": false,
               "backgroundColor": null,
@@ -1864,7 +1864,7 @@
                           "visible": true,
                           "locked": false,
                           "componentIdentifier": "local-module:codeFile/HFL7DQy:CartItemQty",
-                          "insertURL": "https://studio.com/m/CartSystem-XYSJjt.js@vX550cRE74K5poDJci5g#CartItemQty",
+                          "insertURL": "https://studio.com/m/CartSystem-XYSJjt.js@zXvhQOKKBH6d31bT9ENk#CartItemQty",
                           "componentName": "CartItemQty",
                           "controls": {
                             "font": {
@@ -3274,7 +3274,7 @@
           "id": "UZNIzwVrWuad0tPpQl",
           "originalId": "uad0tPpQl",
           "__class": "FrameNode",
-          "name": "Products",
+          "name": "Collection List",
           "visible": true,
           "locked": false,
           "backgroundColor": null,
@@ -3343,7 +3343,7 @@
               "id": "UZNIzwVrWJien3thzo",
               "originalId": "Jien3thzo",
               "__class": "FrameNode",
-              "name": "Product",
+              "name": "Collection Item",
               "visible": true,
               "locked": false,
               "backgroundColor": null,
@@ -4021,7 +4021,7 @@
                           "visible": true,
                           "locked": false,
                           "componentIdentifier": "local-module:codeFile/HFL7DQy:CartItemQty",
-                          "insertURL": "https://studio.com/m/CartSystem-XYSJjt.js@vX550cRE74K5poDJci5g#CartItemQty",
+                          "insertURL": "https://studio.com/m/CartSystem-XYSJjt.js@zXvhQOKKBH6d31bT9ENk#CartItemQty",
                           "componentName": "CartItemQty",
                           "controls": {
                             "font": {
