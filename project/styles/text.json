@@ -56,7 +56,7 @@
     "balance": false,
     "breakpoints": [],
     "minWidth": 0,
-    "fontSize": "0.88rem",
+    "fontSize": "1.75rem",
     "letterSpacing": "0px",
     "lineHeight": "1.2em",
     "paragraphSpacing": 0
@@ -94,12 +94,12 @@
     "decorationStyle": "solid",
     "decorationSkipInk": "auto",
     "decorationOffset": "auto",
-    "balance": true,
+    "balance": false,
     "breakpoints": [],
     "minWidth": 0,
-    "fontSize": "0.88rem",
+    "fontSize": "14px",
     "letterSpacing": "0px",
-    "lineHeight": "1.2em",
+    "lineHeight": "1.3em",
     "paragraphSpacing": 0
   },
   {

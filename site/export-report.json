@@ -1,6 +1,6 @@
 {
   "source": "https://issei-en.com",
-  "exportedAt": "2026-12-04T09:48:19.446Z",
+  "exportedAt": "2026-12-05T09:00:50.032Z",
   "mode": "interactive",
   "publish": {
     "build": "d96cbe8",
@@ -23,5 +23,6 @@
     "index/ko/index.html"
   ],
   "files": 135,
-  "failures": []
+  "failures": [],
+  "skipped": []
 }
