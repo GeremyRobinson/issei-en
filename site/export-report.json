@@ -1,6 +1,7 @@
 {
   "source": "https://issei-en.com",
-  "exportedAt": "2026-12-05T09:00:50.032Z",
+  "builder": "framer",
+  "exportedAt": "2026-12-05T10:44:46.669Z",
   "mode": "interactive",
   "publish": {
     "build": "d96cbe8",
@@ -22,7 +23,12 @@
     "index/rei/index.html",
     "index/ko/index.html"
   ],
-  "files": 135,
+  "files": 137,
   "failures": [],
-  "skipped": []
+  "skipped": [],
+  "maxPages": 500,
+  "overLimit": [],
+  "redirects": [],
+  "notPages": [],
+  "notes": []
 }

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://geremyrobinson.github.io/issei-en/sitemap.xml
